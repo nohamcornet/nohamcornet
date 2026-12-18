@@ -3,11 +3,11 @@
   --heading-font: "Quicksand", sans-serif;
   --nav-font: "Raleway", sans-serif;
 
-  --background-color: #ffffff;
-  --default-color: #555555;
-  --heading-color: #333333;
+  --background-color: #79d7fd;
+  --default-color: #00183e;
+  --heading-color: #000000;
   --accent-color: #000000;
-  --surface-color: #ffffff;
+  --surface-color: #6d9ac7;
   --contrast-color: #ffffff;
 
   scroll-behavior: smooth;
@@ -54,6 +54,34 @@ h6 {
   line-height: 1;
 }
 
+/* Toute la barre du haut (noham.cornet + Accueil) */
+#header {
+  width: 100%;
+  background-color: #000000;        /* Modifie ici la couleur de la barre uniquement */
+  border-bottom: 2px solid #00bbfa; /* Barre horizontale de séparation d'un bord à l'autre */
+  padding: 16px 0;                  /* Hauteur de la barre */
+}
+
+/* Retire la petite boîte blanche autour de "Accueil" */
+#header nav {
+  background: transparent;
+  border: none;
+  padding: 0;
+}
+/* Couleur de "noham.cornet" */
+#header .sitename {
+  color: #00bbfa;
+}
+
+/* Couleur de "Accueil" et des futurs liens du menu */
+#header .nav-link {
+  color: #00bbfa; /* Ajoute !important avant le ";" si tu as gardé text-dark dans le HTML */
+}
+
+/* Optionnel : couleur quand la souris passe sur un lien */
+#header .nav-link:hover {
+  color: #00bbfa;
+}
 .header .logo h1 {
   font-size: 26px;
   margin: 0;
