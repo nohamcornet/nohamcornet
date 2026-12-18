@@ -198,6 +198,13 @@ section,
   gap: 120px;
 }
 
+.portfolio-page #hero h3 {
+  width: fit-content;
+  margin-bottom: 8px;
+  padding-bottom: 4px;
+  border-bottom: 2px solid var(--default-color);
+}
+
 @media (max-width: 992px) {
   .hero .intro .lead {
     font-size: 17px;
