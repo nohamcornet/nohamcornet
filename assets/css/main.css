@@ -3,26 +3,34 @@
   --heading-font: "Quicksand", sans-serif;
   --nav-font: "Raleway", sans-serif;
 
-  --background-color: #79d7fd;
+  --background-color: #000000;
   --default-color: #00183e;
   --heading-color: #000000;
   --accent-color: #ffffff;
   --surface-color: #59a1e8;
   --contrast-color: #ffffff;
   --b-color: #d01020;
-
+  --social-color: #00bbfa;
+  
   scroll-behavior: smooth;
 }
-
+.premier-mot {
+  color: #52656b;
+}
 body {
   color: var(--default-color);
   background-color: var(--background-color);
+  background-image: radial-gradient(circle at 0% 0%, #ffffff 0, #ffffff 580px, transparent 181px);
+  background-image: radial-gradient(circle at 0% 20%,#ffffff 33%, #00C8FF 55%, #0068D8 80%, #0028A8 100%);
+  background-repeat: no-repeat;
   font-family: var(--default-font);
   display: flex;
   flex-direction: column;
   min-height: 100vh;
   margin: 0;
 }
+
+
 
 .main {
   flex: 1;
@@ -104,7 +112,7 @@ h6 {
 section,
 .section {
   color: var(--default-color);
-  background-color: var(--background-color);
+  background-color: transparent;
   padding: 60px 0;
   overflow: clip;
 }
@@ -224,7 +232,7 @@ section,
 
 /* Footer */
 .footer {
-  color: var(--default-color);
+  color: var(--social-color);
   background-color: var(--background-color);
   font-size: 10px;
   padding: 20px 0;
@@ -247,16 +255,16 @@ section,
   width: 40px;
   height: 40px;
   border-radius: 50%;
-  border: 1px solid color-mix(in srgb, var(--default-color), transparent 50%);
+  border: 1px solid color-mix(in srgb, var(--social-color), transparent 20%);
   font-size: 16px;
-  color: color-mix(in srgb, var(--default-color), transparent 50%);
+  color: color-mix(in srgb, var(--social-color), transparent 20%);
   margin: 0 5px;
   transition: 0.3s;
 }
 
 .footer .social-links a:hover {
-  color: var(--accent-color);
-  border-color: var(--accent-color);
+  color: var(--social-color);
+  border-color: #ffffff;
 }
 
 .footer .credits {
