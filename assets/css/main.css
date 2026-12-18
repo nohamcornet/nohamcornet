@@ -11,11 +11,16 @@
   --contrast-color: #ffffff;
   --b-color: #d01020;
   --social-color: #00bbfa;
-  
+  --titre-color: #52656b;
+  --header-color: #66c2ff;
+
   scroll-behavior: smooth;
 }
 .premier-mot {
   color: #52656b;
+}
+.point {
+  color: var(--b-color);
 }
 body {
   color: var(--default-color);
@@ -57,7 +62,7 @@ h6 {
   font-family: var(--heading-font);
 }
 
-/* Header */
+
 .header {
   --background-color: rgba(255, 255, 255, 0);
   color: var(--default-color);
@@ -71,34 +76,35 @@ h6 {
   line-height: 1;
 }
 
-/* Toute la barre du haut (noham.cornet + Accueil) */
+
 #header {
   width: 100%;
   background-color: #000000;
-  border-bottom: 2px solid #00bbfa;
+  border-bottom: 2px solid var(--header-color);
   padding: 16px 0;
 }
 
-/* Retire la petite boîte blanche autour de "Accueil" */
+
 #header nav {
   background: transparent;
   border: none;
   padding: 0;
 }
 
-/* Couleur de "noham.cornet" */
+
 #header .sitename {
-  color: #00bbfa;
+  color: var(--header-color);
+  font-size: 32px;
 }
 
-/* Couleur de "Accueil" et des futurs liens du menu */
+
 #header .nav-link {
-  color: #00bbfa;
+  color: var(--header-color);
 }
 
-/* Optionnel : couleur quand la souris passe sur un lien */
+
 #header .nav-link:hover {
-  color: #00bbfa;
+  color: var(--header-color);
 }
 
 .header .logo h1 {
@@ -108,7 +114,7 @@ h6 {
   color: var(--heading-color);
 }
 
-/* Sections */
+
 section,
 .section {
   color: var(--default-color);
@@ -117,7 +123,6 @@ section,
   overflow: clip;
 }
 
-/* Hero */
 .hero {
   padding-top: 28px;
   display: flex;
@@ -159,44 +164,39 @@ section,
 .btn-b {
   position: relative;
   z-index: 1;
-  padding: 28px 52px !important;
-  font-size: 27px !important;
-  display: inline-flex;
-  align-items: center;
+  display: inline-block;
+  padding: 12px 28px;
   color: var(--default-color);
-  text-decoration: none;
-  border-radius: 6px;
-  transition: color 0.2s ease, transform 0.2s ease;
   font-family: "Barlow", sans-serif;
+  font-size: 30px;
   font-weight: 800;
   font-style: italic;
   text-transform: uppercase;
+  text-decoration: none;
+  transition: 0.2s;
 }
 
+/* Fond blanc incliné derrière le texte */
 .btn-b::before {
   content: "";
   position: absolute;
   inset: 0;
   z-index: -1;
-  border-radius: inherit;
-  border-left: 4px solid var(--b-color);
-  background-color: var(--accent-color);
-  opacity: 0.12;
-  transform: scaleX(0);
-  transform-origin: left;
-  transition: transform 0.2s ease, opacity 0.2s ease;
+  background: var(--accent-color);
+  box-shadow: 5px 5px 0 var(--b-color);
+  transform: rotate(-2deg);
+  opacity: 0;
+  transition: 0.2s;
 }
 
-.btn-b:hover::before,
-.btn-b:focus-visible::before {
-  opacity: 1;
-  transform: scaleX(1);
-}
-
-.btn-b:hover,
-.btn-b:focus-visible {
+/* Effet au survol */
+.btn-b:hover {
   color: var(--b-color);
-  transform: translateX(6px);
+  transform: translateX(10px);
+}
+
+.btn-b:hover::before {
+  opacity: 1;
 }
 
 .hero .cta-group {
@@ -230,12 +230,12 @@ section,
   }
 }
 
-/* Footer */
+
 .footer {
   color: var(--social-color);
   background-color: var(--background-color);
   font-size: 10px;
-  padding: 20px 0;
+  padding: 8px 0 6px;
   position: relative;
   box-shadow: 0 5px 25px rgba(0, 0, 0, 0.05);
 }
@@ -245,18 +245,18 @@ section,
 }
 
 .footer .social-links {
-  margin-top: 20px;
+  margin-top: 6px;
 }
 
 .footer .social-links a {
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 40px;
-  height: 40px;
+  width: 28px;
+  height: 28px;
   border-radius: 50%;
   border: 1px solid color-mix(in srgb, var(--social-color), transparent 20%);
-  font-size: 16px;
+  font-size: 14px;
   color: color-mix(in srgb, var(--social-color), transparent 20%);
   margin: 0 5px;
   transition: 0.3s;
@@ -268,7 +268,7 @@ section,
 }
 
 .footer .credits {
-  margin-top: 10px;
+  margin-top: 4px;
   font-size: 10px;
   text-align: center;
 } 
